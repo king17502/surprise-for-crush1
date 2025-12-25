@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <title>ใส่รหัสลับก่อนเข้า 💌</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, #ff758c, #ff7eb3);
+            height: 100vh;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+        }
+
+        .box {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 30px;
+            border-radius: 20px;
+            text-align: center;
+            width: 300px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            border-radius: 20px;
+            border: none;
+            margin-top: 15px;
+            font-size: 16px;
+            text-align: center;
+        }
+
+        button {
+            margin-top: 15px;
+            padding: 10px 25px;
+            border-radius: 25px;
+            border: none;
+            background: #ff4d6d;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #ff1e4d;
+        }
+
+        .error {
+            margin-top: 10px;
+            color: #ffe6ea;
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="box">
+        <h2>🔐 ใส่รหัสลับ</h2>
+        <p>คนพิเศษเท่านั้นที่เข้าได้ 💕</p>
+
+        <input type="password" id="password" placeholder="รหัสผ่าน">
+        <button onclick="checkPassword()">เข้าไปเลย</button>
+
+        <div class="error" id="error">รหัสไม่ถูกนะ ลองใหม่อีกครั้ง 💔</div>
+    </div>
+
+    <script>
+        // 🔑 เปลี่ยนรหัสผ่านตรงนี้
+        const correctPassword = "1908";
+
+        function checkPassword() {
+            const input = document.getElementById("password").value;
+            const error = document.getElementById("error");
+
+            if (input === correctPassword) {
+                window.location.href = "index1.html"; // หน้าเซอร์ไพรส์
+            } else {
+                error.style.display = "block";
+            }
+        }
+    </script>
+
+</body>
+
+</html>
